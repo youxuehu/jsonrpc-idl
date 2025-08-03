@@ -1,0 +1,16 @@
+syntax = "proto3";
+option go_package = "yeying/api/example";
+package yeying.api.example;
+
+
+message Request {
+  string name = 1;
+}
+
+message Response {
+  string message = 1;
+}
+
+service Greeter {
+  rpc SayHello (Request) returns (Response);
+}
